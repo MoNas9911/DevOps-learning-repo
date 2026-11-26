@@ -1,0 +1,38 @@
+//Level Goal
+//The password for the next level is stored in the only human-readable file in the inhere directory. Tip: if your terminal is messed up, try the “reset” command.
+
+//Commands you may need to solve this level
+//ls , cd , cat , file , du , find
+
+//Solution
+
+//pwd so youre in right directory
+pwd
+output// 
+/home/bandit4/inhere
+
+//list all files in directory
+ls
+
+//go into inhere
+cd inhere
+
+//then list all files in inhere folder
+ls -la
+
+//output:
+-file00 -> -file09 listed
+
+//then youve got to open each one for human readable file, so 00 - 09.
+//run
+file ./*
+//('file' reads type of data in the file,  '.' represets current directory, '*' glob is a wild card and matches all files and folders in given path.)
+//('/' is a delimiter and spearates the two special characters. Cos they would be misinterpreted otherwise)
+
+
+//you'll get a list of all files and their content. File 07 is the only file with ASCII content.
+//then run
+cat ./-file07
+
+//output
+6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
