@@ -13,4 +13,4 @@ ls
 cat readme
 password 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
 
-** if you recieve connection from/to from localhost is blocked then exit, using exit command, and ssh into bandit1 again and provide password
+//if you recieve connection from/to from localhost is blocked then exit, using exit command, and ssh into bandit1 again and provide password
