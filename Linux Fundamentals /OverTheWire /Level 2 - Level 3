@@ -1,0 +1,25 @@
+//Level Goal
+//The password for the next level is stored in a file called --spaces in this filename-- located in the home directory
+
+//Commands you may need to solve this level
+//ls , cd , cat , file , du , find
+
+//Solution
+//ssh into bandit2
+ssh bandit2@bandit.labs.overthewire.org -p 2220
+
+//list files in directory
+ls /home/bandit2
+--space in this filename--
+
+//then read contents of the file (use this command below)
+cat "spaces in this filename" 
+
+//OR
+
+//this solution works for me, the one above doesnt. not sure why.
+cat -- "--spaces in this filename--"
+
+//password: 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+
+//use password to log into bandit3
