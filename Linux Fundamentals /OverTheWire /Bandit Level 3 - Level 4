@@ -1,0 +1,41 @@
+//Level Goal
+//The password for the next level is stored in a hidden file in the inhere directory.
+
+//Commands you may need to solve this level
+//ls , cd , cat , file , du , find
+
+//Solution
+ls -al 
+//lists all files including hidden files, also we can verify if contents are directories or files, directory starts with 'd')
+
+//output
+inhere
+
+//then 
+cd inhere
+//then
+ls -al
+
+//output
+...Hiding-From-You
+
+//then read contents of ...Hiding-From-You
+cat ...Hiding-From-You
+
+//output:
+xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+
+//OR 
+
+find . //(which will find all hidden files in current directory)
+
+//output 
+./inhere/...Hiding-From-You
+
+//then 
+cat ./inhere/...Hiding-From-You
+
+//output: 
+xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+
+//then use password to ssh into next level. 
