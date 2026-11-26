@@ -1,1 +1,27 @@
+Level Goal
+The password for the next level is stored in a file called - located in the home directory
 
+Commands you may need to solve this level
+ls , cd , cat , file , du , find
+
+Solution
+//ssh into bandit 1 
+ssh bandit1@bandit.labs.overthewire.org -p2220
+
+//pwd to confirm youre in home
+pwd
+
+ls /home/bandit1
+//output '-'
+
+//shows only '-' (so only one file, the -located file)
+
+//then execute:
+cat ./-
+
+//OR
+
+-- /home/bandit1/-  
+//(-- is used to open dashed files)
+
+//output is the password: PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
